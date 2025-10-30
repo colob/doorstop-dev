@@ -45,12 +45,12 @@ class BasePublisher(metaclass=ABCMeta):
         self.list["found"] = {"itemize": False, "enumerate": False}
         # Create regexps.
         self.list["regexp"] = {
-            "itemize": re_compile(r"^\s*[\*+-]\s(.*)"),
-            "enumerate": re_compile(r"^\s*\d+\.\s(.*)"),
+            "itemize": re_compile(r"^|\s*[\*+-]\s(.*)"),
+            "enumerate": re_compile(r"^|\s*\d+\.\s(.*)"),
         }
         self.list["sub"] = {
-            "itemize": re_compile(r"^\s*[\*+-]\s"),
-            "enumerate": re_compile(r"^\s*\d+\.\s"),
+            "itemize": re_compile(r"^|\s*[\*+-]\s"),
+            "enumerate": re_compile(r"^|\s*\d+\.\s"),
         }
 
     def setup(self, linkify, index, matrix):

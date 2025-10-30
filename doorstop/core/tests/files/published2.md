@@ -9,6 +9,14 @@ eu fugiat nulla pariatur.
 Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
 deserunt mollit anim id est laborum.
 
+Something:
+ - Item 1
+ - Item 2
+
+Something else:
+ * Item 1
+ * Item 2
+
 *Links: SYS001, SYS002*
 
 ## 1.4 REQ003 {#REQ003}

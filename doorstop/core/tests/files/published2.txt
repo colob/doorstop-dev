@@ -12,6 +12,14 @@
         officia
         deserunt mollit anim id est laborum.
 
+        Something:
+         - Item 1
+         - Item 2
+
+        Something else:
+         * Item 1
+         * Item 2
+
         Links: SYS001, SYS002
 
 1.4     REQ003

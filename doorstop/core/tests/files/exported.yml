@@ -19,6 +19,14 @@ REQ001:
     Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
     deserunt mollit anim id est laborum.
 
+    Something:
+     - Item 1
+     - Item 2
+
+    Something else:
+     * Item 1
+     * Item 2
+
 REQ003:
   active: true
   derived: false

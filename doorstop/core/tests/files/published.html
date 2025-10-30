@@ -78,58 +78,108 @@
   <main class="bd-main order-1">
     <div class="bd-intro ps-lg-4">
       <H1><p>Test document for development of <em>Doorstop</em></p></H1>
-      <h3 id="REQ001">1.2.3 REQ001</h3>
-<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
-tempor incididunt ut labore et dolore magna aliqua.
-Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-aliquip ex ea commodo consequat.
-Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore
-eu fugiat nulla pariatur.
-Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
-deserunt mollit anim id est laborum.</p>
-<p><em>Parent links:</em> <a href="SYS.html#SYS001">SYS001</a>, <a href="SYS.html#SYS002">SYS002</a></p>
-<h2 id="REQ003">1.4 REQ003</h2>
-<p>Unicode: -40° ±1%</p>
-<blockquote>
-<p><code>external/text.txt</code> (line 3)</p>
-</blockquote>
-<p><em>Parent links:</em> <a href="REQ.html#REQ001">REQ001</a></p>
-<h2 id="REQ006">1.5 REQ006</h2>
-<p>Hello, world!</p>
-<blockquote>
-<p><code>external/text.txt</code> (line 3)
-<code>external/text2.txt</code></p>
-</blockquote>
-<p><em>Parent links:</em> <a href="REQ.html#REQ001">REQ001</a></p>
-<h2 id="REQ004">1.6 REQ004</h2>
-<p>Hello, world!</p>
-<h2 id="REQ002">2.1 Plantuml <small>REQ002</small></h2>
-<p>Hello, world!</p>
-<p><code>plantuml format="svg_inline" alt="Use Cases of Doorstop" title="Use Cases of Doorstop"
-@startuml
-Author --&gt; (Create Document)
-Author --&gt; (Create Item)
-Author --&gt; (Link Item to Document)
-Author --&gt; (Link Item to other Item)
-Author --&gt; (Edit Item)
-Author --&gt; (Review Item)
-Author -&gt; (Delete Item)
-Author -&gt; (Delete Document)
-(Export) &lt;- (Author)
-(Import) &lt;- (Author)
-Reviewer --&gt; (Review Item)
-System --&gt; (Suspect Changes)
-System --&gt; (Integrity)
-@enduml</code></p>
-<p><em>Child links:</em> <a href="TST.html#TST001">TST001</a>, <a href="TST.html#TST002">TST002</a></p>
-<h2 id="REQ2-001">2.1 REQ2-001</h2>
-<p>Hello, world!</p>
-<p>Test Math Expressions in Latex Style:</p>
-<p>Inline Style 1: $a \ne 0$
-Inline Style 2: (ax^2 + bx + c = 0)
-Multiline: $$x = {-b \pm \sqrt{b^2-4ac} \over 2a}.$$</p>
-<p><em>Parent links:</em> <a href="REQ.html#REQ001">REQ001</a></p>
-<p><em>Child links:</em> <a href="TST.html#TST001">TST001</a></p>
+      <ul>
+<li><h3 id="REQ001">1.2.3 REQ001</h3></li>
+</ul>
+<ul>
+<li><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod</li>
+<li>tempor incididunt ut labore et dolore magna aliqua.</li>
+<li>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut</li>
+<li>aliquip ex ea commodo consequat.</li>
+<li>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore</li>
+<li>eu fugiat nulla pariatur.</li>
+<li>Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia</li>
+<li>deserunt mollit anim id est laborum.</p></li>
+</ul>
+<ul>
+<li><p>Something:</li>
+<ul>
+<li><li>Item 1</li>
+<li><li>Item 2</p></li>
+</ul>
+</ul>
+<ul>
+<li><p>Something else:</li>
+<ul>
+<li><li>Item 1</li>
+<li><li>Item 2</p></li>
+</ul>
+</ul>
+<ul>
+<li><p><em>Parent links:</em> <a href="SYS.html#SYS001">SYS001</a>, <a href="SYS.html#SYS002">SYS002</a></p></li>
+<li><h2 id="REQ003">1.4 REQ003</h2></li>
+</ul>
+<ul>
+<li><p>Unicode: -40° ±1%</p></li>
+<li><blockquote></li>
+</ul>
+<ul>
+<li><p><code>external/text.txt</code> (line 3)</p></li>
+<li></blockquote></li>
+</ul>
+<ul>
+<li><p><em>Parent links:</em> <a href="REQ.html#REQ001">REQ001</a></p></li>
+<li><h2 id="REQ006">1.5 REQ006</h2></li>
+</ul>
+<ul>
+<li><p>Hello, world!</p></li>
+<li><blockquote></li>
+</ul>
+<ul>
+<li><p><code>external/text.txt</code> (line 3)</li>
+<li><code>external/text2.txt</code></p></li>
+<li></blockquote></li>
+</ul>
+<ul>
+<li><p><em>Parent links:</em> <a href="REQ.html#REQ001">REQ001</a></p></li>
+<li><h2 id="REQ004">1.6 REQ004</h2></li>
+</ul>
+<ul>
+<li><p>Hello, world!</p></li>
+<li><h2 id="REQ002">2.1 Plantuml <small>REQ002</small></h2></li>
+</ul>
+<ul>
+<li><p>Hello, world!</p></li>
+</ul>
+<ul>
+<li><p><code>plantuml format="svg_inline" alt="Use Cases of Doorstop" title="Use Cases of Doorstop"</li>
+<li>@startuml</li>
+<li>Author --&gt; (Create Document)</li>
+<li>Author --&gt; (Create Item)</li>
+<li>Author --&gt; (Link Item to Document)</li>
+<li>Author --&gt; (Link Item to other Item)</li>
+<li>Author --&gt; (Edit Item)</li>
+<li>Author --&gt; (Review Item)</li>
+<li>Author -&gt; (Delete Item)</li>
+<li>Author -&gt; (Delete Document)</li>
+<li>(Export) &lt;<li>(Author)</li>
+<li>(Import) &lt;<li>(Author)</li>
+<li>Reviewer --&gt; (Review Item)</li>
+<li>System --&gt; (Suspect Changes)</li>
+<li>System --&gt; (Integrity)</li>
+<li>@enduml</code></p></li>
+</ul>
+<ul>
+<li><p><em>Child links:</em> <a href="TST.html#TST001">TST001</a>, <a href="TST.html#TST002">TST002</a></p></li>
+<li><h2 id="REQ2-001">2.1 REQ2-001</h2></li>
+</ul>
+<ul>
+<li><p>Hello, world!</p></li>
+</ul>
+<ul>
+<li><p>Test Math Expressions in Latex Style:</p></li>
+</ul>
+<ul>
+<li><p>Inline Style 1: $a \ne 0$</li>
+<li>Inline Style 2: (ax^2<li>bx<li>c = 0)</li>
+<li>Multiline: $$x = {-b \pm \sqrt{b^2-4ac} \over 2a}.$$</p></li>
+</ul>
+<ul>
+<li><p><em>Parent links:</em> <a href="REQ.html#REQ001">REQ001</a></p></li>
+</ul>
+<ul>
+<li><p><em>Child links:</em> <a href="TST.html#TST001">TST001</a></p></li>
+</ul>
     </div>
   </main>
 </div>
